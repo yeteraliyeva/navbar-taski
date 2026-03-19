@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    color: aliceblue;
+    border-radius: 15px;;
+    width: 100%;
+    background-color: blue;
+}
+
+    .navbar .logo {
+        font-size: 20px;
+        font-weight: bold;
+    }
+    .navbar .yeter {
+       display: flex;
+       list-style: none;
+       gap : 20px;
+    }
+    .navbar .yeter li a {
+        text-decoration: none;
+        color: aliceblue;
+        font-size: 15px;
+    }
+    .navbar .yeter li a:hover {
+        color: #ff0000;
+    }
+    .navbar .search {
+        font-size: 20px;
+        cursor: pointer;
+    }
+nav{
+    display: flex;
+    justify-content: space-between;
+}
